@@ -1,0 +1,626 @@
+Dependencies for Project 'Wireless_v2', Target 'Wireless_v2': (DO NOT MODIFY !)
+CompilerVersion: 6240000::V6.24::ARMCLANG
+F (../app/main.c)(0x6B29F36D)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/main.o -MMD)
+I (..\board\sdk_project_config.h)(0x6B177E26)
+I (..\board\clock_config.h)(0x6B177715)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\board\pin_mux.h)(0x6B177715)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\board\interrupt_config.h)(0x6B177715)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\board\dma_config.h)(0x6B177715)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\board\ptmr_config.h)(0x6B177E26)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\board\etmr_config.h)(0x6B177715)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\board\uart_config.h)(0x6B177715)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\HW\Key.h)(0x6B1BEE08)
+I (..\HW\Uart.h)(0x6A923084)
+I (..\HW\Delay.h)(0x6A9FCEFC)
+I (..\APPL\Moto_action.h)(0x6B224FC7)
+I (..\HW\ADC.h)(0x6B162CBD)
+I (..\HW\Stepper.h)(0x6B233FF1)
+I (..\PER\DRV8434.h)(0x6B223E1A)
+I (..\HW\Timer.h)(0x6B13D9DD)
+I (..\APPL\MotoSys.h)(0x6B20AAC7)
+F (..\board\clock_config.c)(0x6B177E26)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/clock_config.o -MMD)
+I (..\board\clock_config.h)(0x6B177715)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\board\clock_config.h)(0x6B177715)()
+F (..\board\pin_mux.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/pin_mux.o -MMD)
+I (..\board\pin_mux.h)(0x6B177715)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+F (..\board\pin_mux.h)(0x6B177715)()
+F (..\board\RamInit0.S)(0x6B179B41)(--target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -D__MICROLIB -MMD -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION=543-o ./objects/raminit0.o)
+F (..\board\RamInit1.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/raminit1.o -MMD)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\board\RamInit2.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/raminit2.o -MMD)
+F (..\board\startup.S)(0x6B179B41)(--target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -D__MICROLIB -MMD -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION=543-o ./objects/startup.o)
+F (..\board\vector.S)(0x6B179B41)(--target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -masm=auto  -Wa,armasm,--diag_suppress=A1950W -c-gdwarf-4 -D__MICROLIB -MMD -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION=543-o ./objects/vector.o)
+F (..\board\vector_table_copy.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/vector_table_copy.o -MMD)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\board\interrupt_config.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/interrupt_config.o -MMD)
+I (..\board\interrupt_config.h)(0x6B177715)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\board\interrupt_config.h)(0x6B177715)()
+F (..\board\dma_config.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/dma_config.o -MMD)
+I (..\board\dma_config.h)(0x6B177715)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+F (..\board\dma_config.h)(0x6B177715)()
+F (..\board\ptmr_config.c)(0x6B179B41)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/ptmr_config.o -MMD)
+I (..\board\ptmr_config.h)(0x6B177E26)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\board\ptmr_config.h)(0x6B177E26)()
+F (..\board\etmr_config.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/etmr_config.o -MMD)
+I (..\board\etmr_config.h)(0x6B177715)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+F (..\board\etmr_config.h)(0x6B177715)()
+F (..\board\adc_config.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/adc_config.o -MMD)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+F (..\board\adc_config.h)(0x6B177715)()
+F (..\board\uart_config.c)(0x6B177715)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/uart_config.o -MMD)
+I (..\board\uart_config.h)(0x6B177715)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+F (..\board\uart_config.h)(0x6B177715)()
+F (..\board\sdk_project_config.h)(0x6B177E26)()
+F (..\platform\drivers\src\clock\YTM32B1Mx\cfmu_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\clock\YTM32B1Mx\clock_YTM32B1Mx.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/clock_ytm32b1mx.o -MMD)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\src\clock\YTM32B1Mx\ipc_hw_access.h)(0x6A475412)
+I (..\platform\drivers\src\clock\YTM32B1Mx\scu_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\platform\drivers\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)()
+F (..\platform\drivers\src\clock\YTM32B1Mx\cmu_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\clock\YTM32B1Mx\ipc_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\clock\YTM32B1Mx\scu_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\inc\clock.h)(0x6A475412)()
+F (..\platform\drivers\inc\clock_manager.h)(0x6A475412)()
+F (..\platform\drivers\src\pins\pins_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/pins_driver.o -MMD)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\src\pins\pins_gpio_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\src\pins\pins_port_hw_access.h)(0x6A475412)
+F (..\platform\drivers\src\pins\pins_gpio_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\pins\pins_port_hw_access.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/pins_port_hw_access.o -MMD)
+I (..\platform\drivers\src\pins\pins_port_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\src\pins\pins_gpio_hw_access.h)(0x6A475412)
+F (..\platform\drivers\src\pins\pins_port_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\inc\pins_driver.h)(0x6A475412)()
+F (..\platform\devices\common\core_common.h)(0x6A475412)()
+F (..\platform\devices\callbacks.h)(0x6A475412)()
+F (..\platform\devices\devassert.h)(0x6A475412)()
+F (..\platform\devices\device_registers.h)(0x6A475412)()
+F (..\platform\devices\floats.h)(0x6A475412)()
+F (..\platform\devices\status.h)(0x6A475412)()
+F (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)()
+F (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)()
+F (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/system_ytm32b1mc0.o -MMD)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)()
+F (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)()
+F (..\platform\drivers\src\interrupt\interrupt_manager.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/interrupt_manager.o -MMD)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\platform\drivers\inc\dma_driver.h)(0x6A475412)()
+F (..\platform\drivers\src\dma\dma_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/dma_driver.o -MMD)
+I (..\platform\drivers\src\dma\dma_irq.h)(0x6A475412)
+I (..\platform\drivers\src\dma\dma_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\platform\drivers\src\dma\dma_hw_access.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/dma_hw_access.o -MMD)
+I (..\platform\drivers\src\dma\dma_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\platform\drivers\src\dma\dma_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\dma\dma_irq.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/dma_irq.o -MMD)
+I (..\platform\drivers\src\dma\dma_irq.h)(0x6A475412)
+I (..\platform\drivers\src\dma\dma_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+F (..\platform\drivers\src\dma\dma_irq.h)(0x6A475412)()
+F (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)()
+F (..\platform\drivers\src\ptmr\ptmr_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/ptmr_driver.o -MMD)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\src\ptmr\ptmr_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\platform\drivers\src\ptmr\ptmr_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\etmr\etmr_common.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/etmr_common.o -MMD)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\src\etmr\etmr_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)()
+F (..\platform\drivers\src\etmr\etmr_hw_access.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/etmr_hw_access.o -MMD)
+I (..\platform\drivers\src\etmr\etmr_hw_access.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+F (..\platform\drivers\src\etmr\etmr_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\etmr\etmr_pwm_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/etmr_pwm_driver.o -MMD)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\src\etmr\etmr_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)()
+F (..\platform\drivers\inc\adc_driver.h)(0x6A475412)()
+F (..\platform\drivers\src\adc\adc_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/adc_driver.o -MMD)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\src\adc\adc_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\platform\drivers\src\adc\adc_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\uart\uart_driver.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/uart_driver.o -MMD)
+I (..\platform\drivers\src\uart\uart_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\src\uart\uart_irq.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\platform\drivers\src\uart\uart_irq.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/uart_irq.o -MMD)
+I (..\platform\drivers\src\uart\uart_irq.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\platform\drivers\src\uart\uart_irq.h)(0x6A475412)()
+F (..\platform\drivers\src\uart\uart_hw_access.h)(0x6A475412)()
+F (..\platform\drivers\src\uart\uart_hw_access.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/uart_hw_access.o -MMD)
+I (..\platform\drivers\src\uart\uart_hw_access.h)(0x6A475412)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+F (..\platform\drivers\inc\uart_driver.h)(0x6A475412)()
+F (..\CMSIS\Core\Include\cachel1_armv7.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_armcc.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_armclang.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_armclang_ltm.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_ccarm.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_compiler.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_gcc.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_iccarm.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\cmsis_version.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_armv81mml.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_armv8mbl.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_armv8mml.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm0.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm0plus.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm1.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm23.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm3.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm35p.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm4.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm55.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_cm7.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_sc000.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\core_sc300.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\mpu_armv7.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\mpu_armv8.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\pmu_armv8.h)(0x6A475413)()
+F (..\CMSIS\Core\Include\tz_context.h)(0x6A475413)()
+F (..\rtos\osif\osif.h)(0x6A475412)()
+F (..\rtos\osif\osif_baremetal.c)(0x6A475412)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/osif_baremetal.o -MMD)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock_manager.h)(0x6A475412)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+F (..\APPL\Moto_action.c)(0x6B29DBC3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/moto_action.o -MMD)
+I (..\APPL\Moto_action.h)(0x6B224FC7)
+I (..\HW\Stepper.h)(0x6B233FF1)
+I (..\board\sdk_project_config.h)(0x6B177E26)
+I (..\board\clock_config.h)(0x6B177715)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\board\pin_mux.h)(0x6B177715)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\board\interrupt_config.h)(0x6B177715)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\board\dma_config.h)(0x6B177715)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\board\ptmr_config.h)(0x6B177E26)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\board\etmr_config.h)(0x6B177715)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\board\uart_config.h)(0x6B177715)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\PER\DRV8434.h)(0x6B223E1A)
+I (..\HW\ADC.h)(0x6B162CBD)
+I (..\APPL\MotoSys.h)(0x6B20AAC7)
+I (..\HW\Key.h)(0x6B1BEE08)
+I (..\HW\TIMER.h)(0x6B13D9DD)
+I (..\HW\Uart.h)(0x6A923084)
+I (..\HW\Delay.h)(0x6A9FCEFC)
+F (..\APPL\MotoSys.c)(0x6B21EB3E)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/motosys.o -MMD)
+I (..\APPL\MotoSys.h)(0x6B20AAC7)
+I (..\APPL\Moto_action.h)(0x6B224FC7)
+I (..\HW\Key.h)(0x6B1BEE08)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\HW\Uart.h)(0x6A923084)
+F (..\HW\ADC.c)(0x6B162CB8)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/adc.o -MMD)
+I (..\HW\ADC.h)(0x6B162CBD)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+F (..\HW\Delay.c)(0x6B0A47D6)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/delay.o -MMD)
+I (..\HW\Delay.h)(0x6A9FCEFC)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+F (..\HW\Key.c)(0x6B209BDE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/key.o -MMD)
+I (..\HW\Key.h)(0x6B1BEE08)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\HW\UART.h)(0x6A923084)
+I (..\APPL\MotoSys.h)(0x6B20AAC7)
+I (..\APPL\Moto_action.h)(0x6B224FC7)
+F (..\HW\Stepper.c)(0x6B17FA36)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/stepper.o -MMD)
+I (..\HW\Stepper.h)(0x6B233FF1)
+I (..\board\sdk_project_config.h)(0x6B177E26)
+I (..\board\clock_config.h)(0x6B177715)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\board\pin_mux.h)(0x6B177715)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\board\interrupt_config.h)(0x6B177715)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\board\dma_config.h)(0x6B177715)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\board\ptmr_config.h)(0x6B177E26)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\board\etmr_config.h)(0x6B177715)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\board\uart_config.h)(0x6B177715)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+I (..\PER\DRV8434.h)(0x6B223E1A)
+I (..\platform\drivers\src\etmr\etmr_hw_access.h)(0x6A475412)
+F (..\HW\Timer.c)(0x6B13AD11)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/timer.o -MMD)
+I (..\HW\Timer.h)(0x6B13D9DD)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+F (..\HW\Uart.c)(0x6A90E887)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/uart.o -MMD)
+I (..\HW\Uart.h)(0x6A923084)
+I (..\board\sdk_project_config.h)(0x6B177E26)
+I (..\board\clock_config.h)(0x6B177715)
+I (..\platform\drivers\inc\clock.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
+I (..\platform\drivers\inc\..\src\clock\YTM32B1Mx\clock_YTM32B1Mx.h)(0x6A475412)
+I (..\board\pin_mux.h)(0x6B177715)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\board\interrupt_config.h)(0x6B177715)
+I (..\platform\drivers\inc\interrupt_manager.h)(0x6A475412)
+I (..\board\dma_config.h)(0x6B177715)
+I (..\platform\drivers\inc\dma_driver.h)(0x6A475412)
+I (..\board\ptmr_config.h)(0x6B177E26)
+I (..\platform\drivers\inc\ptmr_driver.h)(0x6A475412)
+I (..\board\etmr_config.h)(0x6B177715)
+I (..\platform\drivers\inc\etmr\etmr_common.h)(0x6A475412)
+I (..\platform\devices\callbacks.h)(0x6A475412)
+I (..\platform\drivers\inc\etmr\etmr_pwm_driver.h)(0x6A475412)
+I (..\board\adc_config.h)(0x6B177715)
+I (..\platform\drivers\inc\adc_driver.h)(0x6A475412)
+I (..\board\uart_config.h)(0x6B177715)
+I (..\platform\drivers\inc\uart_driver.h)(0x6A475412)
+I (..\rtos\osif\osif.h)(0x6A475412)
+F (..\PER\DRV8434.c)(0x6B29DBD7)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m33+nodsp -mfpu=none -mfloat-abi=soft -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -Wno-reserved-identifier -I ../board -I ../platform/drivers/src/clock/YTM32B1Mx -I ../platform/drivers/src/pins -I ../platform/drivers/src/dma -I ../platform/drivers/src/etmr -I ../platform/drivers/src/adc -I ../platform/drivers/src/uart -I ../platform/drivers/inc -I ../platform/drivers/inc/etmr -I ../platform/devices/common -I ../platform/devices -I ../platform/devices/YTM32B1MC0/include -I ../platform/devices/YTM32B1MC0/startup -I ../CMSIS/Core/Include -I ../rtos/osif -I ../APPL -I ../HW -I ../PER -I ../platform/drivers/src/ptmr-ID:/Keil_v5/ARM/Packs/YTMicro/YTM32B1MC0_DFP/1.4.0/Device/Include-D__UVISION_VERSION="543" -DYTM32B1MC0 -DCPU_YTM32B1MC0-o ./objects/drv8434.o -MMD)
+I (..\PER\DRV8434.h)(0x6B223E1A)
+I (..\platform\drivers\inc\pins_driver.h)(0x6A475412)
+I (..\platform\devices\device_registers.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0.h)(0x6A475412)
+I (..\CMSIS\Core\Include\core_cm33.h)(0x6A475413)
+I (..\platform\devices\common\core_common.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\startup\system_YTM32B1MC0.h)(0x6A475412)
+I (..\platform\devices\YTM32B1MC0\include\YTM32B1MC0_features.h)(0x6A475412)
+I (..\platform\devices\devassert.h)(0x6A475412)
+I (..\platform\devices\status.h)(0x6A475412)
