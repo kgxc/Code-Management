@@ -85,7 +85,7 @@ void task_100ms(void)
 
 void task_1000ms(void)
 {
-	  
+	  UART_Printf("TEST git \r\n");
 }
 /* USER CODE END 0 */
 
